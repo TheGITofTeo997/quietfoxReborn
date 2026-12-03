@@ -109,7 +109,10 @@ toolbarbutton.bookmark-item{
     box-shadow: none !important;
     height: 32px !important;
     transform: scale(1.1) !important;
-    border-radius: 6px !important;
+     border-radius: calc(var(--button-corner-rounding) / 1.1) !important;
+}
+#forward-button > .toolbarbutton-icon {
+    border-radius: var(--button-corner-rounding) !important;
 }
 
 :root:not([uidensity="compact"]) #back-button:not([disabled]):not([open]):active > .toolbarbutton-icon {
@@ -1205,7 +1208,6 @@ hbox#taskbar-tabs-button.urlbar-page-action:hover {
   height: 28px !important;
   padding-left: 2px !important;
 }
-
 @media (prefers-color-scheme:light){
     .urlbarView-row {
         background-color: var(--transparent-color) !important;
